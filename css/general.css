@@ -12,9 +12,14 @@ body {
    input,button {
    box-sizing: border-box;
    }
+   a {
+   text-decoration: none;
+   color: inherit;
+   }
    .body {
         display: grid;
         grid-template-columns: 1fr;
         padding-top: 90px;
         padding-left: 100px;
+        padding: 90px 20px 0px 100px;
     }
