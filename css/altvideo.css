@@ -1,0 +1,42 @@
+   .grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    row-gap: 40px;
+    column-gap: 20px;
+    background-color: rgba(200, 200, 200, 0.2);
+    padding: 20px;
+   }
+   .thumbnails {
+    cursor: pointer;
+    width: 100%;
+    margin-bottom: 10px;
+   }
+   .info {
+    display: flex;
+    justify-items: left;
+   }
+   .channel {
+    cursor: pointer;
+    width: 40px;
+    height: 40px;
+    border-radius: 20px;
+   }
+   .description {
+    padding-left: 5px;
+   }
+   .title {
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: 600;
+    margin-bottom: 20px;
+   }
+   .channelname,
+   .faded {
+    font-size: 14px;
+    opacity: 0.7;
+    line-height: 18px;
+    margin-bottom: 3px;
+   }
+   .channelname {
+    cursor: pointer;
+   }

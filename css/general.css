@@ -1,0 +1,20 @@
+body {
+   margin: 0px;
+   padding: 0px;
+   height: 2000px;
+           background-color: rgb(247, 247, 247);
+}
+ p {
+   font-family: Roboto,Arial;
+   margin: 0px;
+   margin: 0px;
+   }
+   input,button {
+   box-sizing: border-box;
+   }
+   .body {
+        display: grid;
+        grid-template-columns: 1fr;
+        padding-top: 90px;
+        padding-left: 100px;
+    }

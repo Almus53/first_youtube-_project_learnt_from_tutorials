@@ -1,0 +1,117 @@
+   .top {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        height: 60px;
+        position: fixed;
+        left: 0px;
+        right: 0px;
+        background-color: white;
+        z-index: 1;
+        border-bottom: 1px solid;
+        border-color: rgb(198, 198, 198);
+    }
+    .left {
+        display: flex;
+        align-items: center;
+        padding: 0px 10px;
+    }
+    .hammenu {
+        height: 24px;
+        cursor: pointer;
+        margin: 0px 10px;
+    }
+    .ytlogo {
+        height: 22px;
+        cursor: pointer;
+        margin: 0px 5px 0px 22px;
+    }
+    .middle {
+        flex: 1;
+        max-width: 500px;
+        justify-content: center;
+        display: flex;
+        height: 40px;
+    }
+    .searchbox {
+        flex: 1;
+       padding-left: 7px;
+       font-family: Roboto,Arial;
+       font-size: 16px;
+       font-weight: 500;
+       border-style: solid;
+       border-radius: 2px 0px 0px 2px;
+       border-color: rgb(203, 203, 203);
+       background-color: white;
+       border-width: 1px;
+       width: 0;
+       box-shadow: inset 1px 2px 2px rgba(40, 40, 40, 0.05);
+    }
+    .searchbtn {
+        width: 55px;
+        border-radius: 0px 2px 2px 0px;
+        border-style: solid;
+        border-color: rgb(204, 204, 204);
+        background-color: rgba(200, 200, 200, 0.1);
+        border-width: 1px 1px 1px 0px;
+        cursor: pointer;
+        box-shadow: inset 1px 2px 2px rgba(41, 41, 41, 0.1);
+    }
+    .searchbtn:hover {
+        background-color: rgba(200, 200, 200, 0.3);
+    }
+    .searchbtn:active {
+       background-color: rgba(200, 200, 200, 0.5);
+    }
+    .psudo {
+        width: 25px;
+        vertical-align: middle;
+    }
+    .voicebtn {
+        margin-left: 10px;
+        width: 40px;
+        border-radius: 20px;
+        border-width: 0px;
+        cursor: pointer;
+
+    }
+    .right {
+        display: flex;
+        gap: 20px;
+        width: 160px;
+        margin: 0px 30px;
+    }
+    .icons {
+        width: 24px;
+        align-items: center;
+        cursor: pointer;
+    }
+    .notification {
+        position: relative;
+        display: flex;
+        align-items: center;
+    }
+    .notifynum {
+        background-color: red;
+        color: white;
+        font-family: Roboto,Arial;
+        font-size: 10px;
+        width: 16px;
+        height: 16px;
+        border-radius: 10px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        position: absolute;
+        top: 1px;
+        right: -8px;
+        border-color: white;
+        border-width: 2px;
+        border-style: solid;
+    }
+    .self {
+        margin: 0px 5px;
+        width: 30px;
+        border-radius: 15px;
+        cursor: pointer;
+    }

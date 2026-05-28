@@ -1,0 +1,29 @@
+.nav {
+    display: flex;
+    flex-direction: column;
+    width: 60px;
+    align-items: center;
+    justify-content: space-between;
+    max-height: 500px;
+    padding-top: 20px;
+  }
+.navbtn {
+    display: flex;
+    flex-direction: column;
+    height: 100px;
+    width: 70px;
+    cursor: pointer;
+    padding-top: 20px;
+    transition: background-color 300ms;
+    align-items: center;
+  }
+.navbtn:hover {
+    background-color: rgba(154, 154, 155, 0.2);
+}
+  .navicons {
+    width: 25px;
+  }
+  .navname {
+    font-size: 10px;
+    text-align: center;
+  }

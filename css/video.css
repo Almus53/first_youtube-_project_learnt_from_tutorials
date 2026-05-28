@@ -1,0 +1,53 @@
+        .main {
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            row-gap: 20px;
+            column-gap: 10px;     
+        }
+        .video {
+            min-width: 200px;
+            max-width: 400px;
+        }
+        .thumbnail-container {
+            width: 100%;   
+            position: relative;
+        }
+        .thumbnails {
+            width: 100%;
+        }
+        .time {
+            position: absolute;
+            right: 5px;
+            bottom: 10px;
+            background-color: rgb(0, 0, 0);
+            color: white;
+            font-family: Roboto,Arial;
+            font-size: 12px;
+            font-weight: 500;
+            padding: 3px;
+            border-radius: 3px;
+        }
+        .vidinfo {
+            display: grid;
+            grid-template-columns: 40px 1fr;
+            margin-top: 15px;
+        }
+        .channelicons {
+            width: 40px;
+            border-radius: 20px;
+        }
+        .description {
+            display: flex;
+            flex-direction: column;
+            margin-left: 10px;
+        }
+        .title {
+            font-size: 17px;
+            font-weight: 600;
+            margin-bottom: 15px;
+        }
+        .nameandviews {
+            font-size: 15px;
+            opacity: 0.7;
+            line-height: 20px;
+        }

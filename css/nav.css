@@ -1,0 +1,32 @@
+    .nav {
+        display: flex;     
+        flex-direction: column;  
+        position: fixed;
+        z-index: 2;
+        top: 60px;
+        bottom: 0px;
+        left: 0px;
+        background-color: white;  
+    }
+    .navbtn {
+        margin-right: 5px;
+        cursor: pointer;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        width: 70px;
+        height: 100px;
+        transition: background-color 300ms;
+    }
+    .navbtn:hover {
+        background-color: rgba(154, 154, 155, 0.2);
+    }
+
+    .navicons {
+        width: 25px;
+    }
+    .navnames {
+        font-size: 10px;
+        text-align: center;
+    }

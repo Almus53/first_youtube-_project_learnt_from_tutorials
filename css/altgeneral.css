@@ -1,0 +1,15 @@
+ body {
+  margin: 0px;
+ }
+ input, button {
+    box-sizing: border-box;
+  }
+  p {
+    font-family: Roboto, Arial;
+    margin: 0px;
+    padding: 0px;
+   }
+     .body {
+    display: grid;
+    grid-template-columns: 75px 1fr;
+  }
